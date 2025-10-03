@@ -1,0 +1,2 @@
+#ignora variaveis de ambiente
+.env
